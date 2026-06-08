@@ -1,0 +1,16 @@
+{
+  "name": "playwright-ios-dg",
+  "version": "1.0.0",
+  "description": "Playwright iOS Real Device test for Dollar General on LambdaTest",
+  "scripts": {
+    "test": "node playwright-ios-RD-DG.js"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "expect": "^29.0.0",
+    "playwright": "1.53.0"
+  }
+}
